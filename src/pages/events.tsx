@@ -74,6 +74,22 @@ const BRISBANE_PHOTOS: string[] = [
   "/lovable-uploads/iScreen Shoter - Photos - 250923165250.png",
 ];
 
+const EVENT_PHOTOS: Record<string, string[]> = {
+  "2025-09-18-brisbane": BRISBANE_PHOTOS,
+  "2025-10-09-kolkata": [
+    "/lovable-uploads/kolkata-1.jpg",
+    "/lovable-uploads/kolkata-2.jpg",
+  ],
+  "2025-10-12-bengaluru": [
+    "/lovable-uploads/bangalore-1.jpg",
+    "/lovable-uploads/bangalore-2.jpg",
+  ],
+  "2025-10-18-pune": [
+    "/lovable-uploads/pune-1.jpg",
+    "/lovable-uploads/pune-2.jpg",
+  ],
+};
+
 // Optional: YouTube/Vimeo embed for Brisbane highlights
 const BRISBANE_VIDEOS: { title: string; embedUrl: string }[] = [
   { title: "Highlights Reel", embedUrl: "https://www.youtube.com/embed/x4QMCMoz6ec" },
