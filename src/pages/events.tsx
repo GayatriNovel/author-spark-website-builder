@@ -246,7 +246,9 @@ export default function Events() {
             )}
 
             {/* All Event photos and Brisbane videos */}
-            {e.id === "2025-09-18-brisbane" && (
+            {/* Event photos and Brisbane video */}
+{((EVENT_PHOTOS[e.id]?.length ?? 0) > 0 ||
+  e.id === "2025-09-18-brisbane") && (
               <div style={{ marginTop: 16 }}>
                 {BRISBANE_VIDEOS.length > 0 && (
                   <div style={{ marginBottom: 16 }}>
