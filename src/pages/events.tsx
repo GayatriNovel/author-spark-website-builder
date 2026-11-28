@@ -250,8 +250,7 @@ export default function Events() {
 {((EVENT_PHOTOS[e.id]?.length ?? 0) > 0 ||
   e.id === "2025-09-18-brisbane") && (
               <div style={{ marginTop: 16 }}>
-                {BRISBANE_VIDEOS.length > 0 && (
-                  <div style={{ marginBottom: 16 }}>
+{e.id === "2025-09-18-brisbane" && BRISBANE_VIDEOS.length > 0 && (                  <div style={{ marginBottom: 16 }}>
                     <h4 style={{ marginBottom: 8 }}>Videos</h4>
                     <div
                       style={{
@@ -292,8 +291,7 @@ export default function Events() {
                   </div>
                 )}
 
-                {BRISBANE_PHOTOS.length > 0 && (
-                  <div>
+{(EVENT_PHOTOS[e.id]?.length ?? 0) > 0 && (                  <div>
                     <h4 style={{ marginBottom: 8 }}>Photo Gallery</h4>
                     <div
                       style={{
@@ -303,12 +301,10 @@ export default function Events() {
                           "repeat(auto-fill, minmax(160px, 1fr))",
                       }}
                     >
-                      {BRISBANE_PHOTOS.map((src, i) => (
-                        <img
+{(EVENT_PHOTOS[e.id] ?? []).map((src, i) => (                        <img
                           key={i}
                           src={src}
-                          alt={`Brisbane event photo ${i + 1}`}
-                          style={{
+alt={`${e.city} event photo ${i + 1}`}                          style={{
                             width: "100%",
                             height: 176,
                             objectFit: "contain",
