@@ -82,8 +82,13 @@ const EVENT_PHOTOS: Record<string, string[]> = {
     "/lovable-uploads/kolkata-3.heic",
   ],
   "2025-10-12-bengaluru": [
-    "/lovable-uploads/bangalore-1.jpg",
-    "/lovable-uploads/bangalore-2.jpg",
+    "/lovable-uploads/GAG02188.JPG",
+    "/lovable-uploads/GAG02265.JPG",
+    "/lovable-uploads/GAG02232.JPG",
+    "/lovable-uploads/GAG02099.JPG",
+      "/lovable-uploads/DSC_6318.jpg",
+    "/lovable-uploads/GAG02265.JPG",
+    
   ],
   "2025-10-18-pune": [
     "/lovable-uploads/pune-1.jpg",
