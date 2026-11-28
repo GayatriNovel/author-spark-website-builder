@@ -87,6 +87,8 @@ const EVENT_PHOTOS: Record<string, string[]> = {
   "2025-10-18-pune": [
     "/lovable-uploads/pune-1.jpg",
     "/lovable-uploads/pune-2.jpg",
+    "/lovable-uploads/pune-3.jpg",
+    "/lovable-uploads/pune-4.jpg",
   ],
 };
 
