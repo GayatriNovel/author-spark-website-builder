@@ -245,7 +245,7 @@ export default function Events() {
               <p style={{ marginTop: 8, fontSize: 14 }}>{e.description}</p>
             )}
 
-            {/* Brisbane-only media */}
+            {/* All Event photos and Brisbane videos */}
             {e.id === "2025-09-18-brisbane" && (
               <div style={{ marginTop: 16 }}>
                 {BRISBANE_VIDEOS.length > 0 && (
