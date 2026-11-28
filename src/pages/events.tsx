@@ -79,7 +79,7 @@ const EVENT_PHOTOS: Record<string, string[]> = {
   "2025-10-09-kolkata": [
     "/lovable-uploads/kolkata-1.HEIC",
     "/lovable-uploads/kolkata-2.HEIC",
-    "/lovable-uploads/kolkata-3.HEIC",
+    "/lovable-uploads/kolkata-3.heic",
   ],
   "2025-10-12-bengaluru": [
     "/lovable-uploads/bangalore-1.jpg",
