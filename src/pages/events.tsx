@@ -88,7 +88,7 @@ const EVENT_PHOTOS: Record<string, string[]> = {
     "/lovable-uploads/pune-1.jpg",
     "/lovable-uploads/pune-2.jpg",
     "/lovable-uploads/pune-3.jpg",
-    "/lovable-uploads/pune-4.jpg",
+    "/lovable-uploads/pune-4.JPG",
     "/lovable-uploads/pune-5.jpg",
   ],
 };
