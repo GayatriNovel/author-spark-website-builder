@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, MessageSquare, BookOpen } from "lucide-react";
+import { Mail, MessageSquare } from "lucide-react";
 import { useRef } from "react";
 import { useToast } from "@/components/ui/use-toast";
 
