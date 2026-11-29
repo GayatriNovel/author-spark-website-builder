@@ -197,8 +197,7 @@ export default function Events() {
       color: "#665e54",
     }}
   >
-    Readings, book launches and conversations with readers—from
-    Brisbane to India and beyond.
+       Readings, book launches and conversations with readers across Australia, India and Malaysia.
   </p>
 </header>
 
