@@ -154,7 +154,7 @@ export default function Events() {
   return (
     <main style={{ maxWidth: 1040, margin: "0 auto", padding: "2rem 1rem" }}>
       <header style={{ textAlign: "center", marginBottom: "2rem" }}>
-        <h1 style={{ fontSize: 28, margin: 0 }}>Author Events — India Tour</h1>
+        <h1 style={{ fontSize: 28, margin: 0 }}>Author Events</h1>
         <p style={{ color: "#555" }}>
           RSVP below to secure your spot. Limited seating at bookstores.
         </p>
