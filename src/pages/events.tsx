@@ -121,6 +121,18 @@ const EVENT_PHOTOS: Record<string, string[]> = {
     "/lovable-uploads/pune-4.JPG",
     "/lovable-uploads/pune-5.jpg",
   ],
+    "2026-07-18-kenmore": [
+    "/lovable-uploads/kenmore-1.jpg",
+    "/lovable-uploads/kenmore-2.jpg",
+  ],
+  "2026-08-14-kuala-lumpur": [
+    "/lovable-uploads/kuala-lumpur-1.jpg",
+    "/lovable-uploads/kuala-lumpur-2.jpg",
+  ],
+  "2026-09-12-mitchelton": [
+    "/lovable-uploads/mitchelton-1.jpg",
+    "/lovable-uploads/mitchelton-2.jpg",
+  ],
 };
 
 // Optional: YouTube/Vimeo embed for Brisbane highlights
