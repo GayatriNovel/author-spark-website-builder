@@ -154,12 +154,53 @@ export default function Events() {
 
   return (
     <main style={{ maxWidth: 1040, margin: "0 auto", padding: "2rem 1rem" }}>
-      <header style={{ textAlign: "center", marginBottom: "2rem" }}>
-        <h1 style={{ fontSize: 28, margin: 0 }}>Author Events</h1>
-        <p style={{ color: "#555" }}>
-    
-        </p>
-      </header>
+      <header
+  style={{
+    textAlign: "center",
+    padding: "48px 20px",
+    marginBottom: "2rem",
+    background: "#f6f1e9",
+    borderRadius: 16,
+  }}
+>
+  <p
+    style={{
+      fontSize: 12,
+      letterSpacing: "0.18em",
+      textTransform: "uppercase",
+      color: "#79654d",
+      margin: "0 0 14px",
+    }}
+  >
+    Events & Conversations
+  </p>
+
+  <h1
+    style={{
+      fontFamily: "Georgia, serif",
+      fontSize: "clamp(32px, 5vw, 48px)",
+      fontWeight: 400,
+      lineHeight: 1.15,
+      color: "#29251f",
+      margin: "0 0 16px",
+    }}
+  >
+    Stories beyond the page
+  </h1>
+
+  <p
+    style={{
+      maxWidth: 520,
+      margin: "0 auto",
+      fontSize: 16,
+      lineHeight: 1.7,
+      color: "#665e54",
+    }}
+  >
+    Readings, book launches and conversations with readers—from
+    Brisbane to India and beyond.
+  </p>
+</header>
 
       {/* Upcoming */}
       <section style={{ marginBottom: "2rem" }}>
