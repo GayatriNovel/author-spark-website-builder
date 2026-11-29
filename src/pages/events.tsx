@@ -131,8 +131,8 @@ const EVENT_PHOTOS: Record<string, string[]> = {
     "/lovable-uploads/kenmore-2.jpg",
   ],
   "2026-08-14-kuala-lumpur": [
-    "/lovable-uploads/kuala-lumpur-1.jpg",
-    "/lovable-uploads/kuala-lumpur-2.jpg",
+    "/lovable-uploads/kuala-lumpur-1.JPG",
+    "/lovable-uploads/kuala-lumpur-2.JPG",
   ],
   "2026-09-12-mitchelton": [
     "/lovable-uploads/mitchelton-1.jpg",
