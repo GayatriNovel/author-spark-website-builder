@@ -136,7 +136,8 @@ const EVENT_PHOTOS: Record<string, string[]> = {
   ],
   "2026-09-12-mitchelton": [
     "/lovable-uploads/mitchelton-1.jpg",
-    "/lovable-uploads/mitchelton-2.jpg",
+    "/lovable-uploads/mitchelton-3.jpeg",
+    "/lovable-uploads/mitchelton-4.jpg"
   ],
 };
 
