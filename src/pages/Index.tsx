@@ -33,7 +33,7 @@ const Index = () => {
   </Link>
 </div>
 
-    
+    <Contact />
       <Footer />
     </div>
   );
