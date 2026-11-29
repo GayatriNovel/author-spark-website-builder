@@ -15,21 +15,21 @@ const Hero = () => {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroImage})` }}
       >
-        <div className="absolute inset-0 bg-gradient-hero opacity-75"></div>
+        <div className="absolute inset-0 bg-gradient-hero opacity-75" />
       </div>
 
       {/* Content */}
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center text-white">
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Gayatri
+            Gayatri{" "}
             <span className="bg-gradient-accent bg-clip-text text-transparent">
-              {" "}Sarkar
+              Sarkar
             </span>
           </h1>
 
           <p className="text-xl md:text-2xl mb-4 text-white/90 font-light">
-            Author & Storyteller
+            Author &amp; Storyteller
           </p>
 
           <p className="text-lg mb-8 text-white/80 max-w-2xl mx-auto leading-relaxed">
@@ -53,7 +53,7 @@ const Hero = () => {
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white/60 animate-bounce">
-        <div className="w-1 h-16 bg-gradient-to-b from-transparent via-white/40 to-transparent rounded-full"></div>
+        <div className="w-1 h-16 bg-gradient-to-b from-transparent via-white/40 to-transparent rounded-full" />
       </div>
     </section>
   );
