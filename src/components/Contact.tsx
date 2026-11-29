@@ -75,17 +75,6 @@ const Contact = () => {
                 </Button>
               </CardContent>
             </Card>
-            
-            <Card className="bg-background shadow-book hover:shadow-elegant transition-all duration-300">
-              <CardContent className="p-6 text-center">
-                <BookOpen className="w-8 h-8 text-accent mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-primary mb-2">Book Clubs</h3>
-                <p className="text-muted-foreground mb-4">Interested in a virtual visit?</p>
-                <Button variant="outline" className="w-full">
-                  Schedule a Visit
-                </Button>
-              </CardContent>
-            </Card>
           </div>
           
           {/* Contact Form */}
