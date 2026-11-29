@@ -2,13 +2,13 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/author-hero.jpg";
 
 const Hero = () => {
-  const scrollToContact = () => {
-    const el = document.getElementById("contact");
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    } else {
-      // Fallback: jump to anchor if it's on a different route or not yet mounted
-      window.location.hash = "#contact";
+  const scrollToContact = () => {const scrollToContact = () => {
+  const el = document.getElementById("contact");
+
+  if (el) {
+    el.scrollIntoView({ behavior: "smooth" });
+  }
+};
     }
   };
 
