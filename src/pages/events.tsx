@@ -204,7 +204,6 @@ export default function Events() {
     
       {/* Past (Brisbane Gallery) */}
       <section>
-        <h2 style={{ fontSize: 22, marginBottom: 12 }}>Past Events</h2>
         {past.map((e) => (
           <article
             key={e.id}
