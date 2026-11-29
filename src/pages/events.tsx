@@ -64,6 +64,30 @@ const EVENTS: EventItem[] = [
     status: "past",
     cover: "/lovable-uploads/brisbane.jpg",
   },
+    {
+    id: "2026-07-18-kenmore",
+    title: "Meet the Author — The Wildflower of Assam",
+    city: "Brisbane",
+    venue: "Brisbane City Council — Kenmore Library",
+    date: "Sat, Jul 18, 2026",
+    status: "past",
+  },
+  {
+    id: "2026-08-14-kuala-lumpur",
+    title: "Reader's Festival",
+    city: "Kuala Lumpur",
+    venue: "Kuala Lumpur, Malaysia",
+    date: "Aug 14–15, 2026",
+    status: "past",
+  },
+  {
+    id: "2026-09-12-mitchelton",
+    title: "Meet the Author — The Wildflower of Assam",
+    city: "Brisbane",
+    venue: "Brisbane City Council — Mitchelton Library",
+    date: "Sat, Sep 12, 2026",
+    status: "past",
+  },
 ];
 
 // Put your uploaded photos (exact filenames) under /public/lovable-uploads
